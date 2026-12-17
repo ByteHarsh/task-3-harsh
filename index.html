@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Northstar Studio is a creative studio building thoughtful brands and digital experiences."
+  >
+
+  <title>Northstar Studio — Creative Design Studio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header__inner">
+
+      <a class="brand" href="#home" aria-label="Northstar Studio home">
+        <span class="brand__mark">N</span>
+        <span class="brand__name">northstar<span>.</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a class="main-nav__link" href="#home">Home</a>
+        <a class="main-nav__link" href="#work">Our Work</a>
+        <a class="main-nav__link" href="#about">About</a>
+        <a class="main-nav__link" href="#contact">Contact</a>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+      >
+        <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+      </button>
+
+      <a class="header-cta" href="#contact">
+        Let's talk <span aria-hidden="true">↗</span>
+      </a>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero__inner">
+
+        <div class="hero__content">
+
+          <p class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            Independent creative studio
+          </p>
+
+          <h1 class="hero__title">
+            We build brands
+            <span>that move</span>
+            people forward.
+          </h1>
+
+          <p class="hero__description">
+            We help ambitious businesses turn good ideas into
+            meaningful brands and digital experiences.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#work" class="button button--primary">
+              Explore our work <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#about" class="text-link">
+              Discover our approach <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+        </div>
+
+        <div class="hero__visual">
+
+          <div class="hero-card">
+
+            <div class="hero-card__top">
+              <span>Selected perspective</span>
+              <span>01 / 04</span>
+            </div>
+
+            <div class="hero-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+                alt="Modern creative studio workspace"
+              >
+            </div>
+
+            <div class="hero-card__caption">
+              <span>Ideas into impact.</span>
+              <span aria-hidden="true">✳</span>
+            </div>
+
+          </div>
+
+          <div class="hero__decoration" aria-hidden="true">✳</div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- INTRO STRIP -->
+    <section class="intro-strip">
+      <div class="intro-strip__inner">
+
+        <p>Strategy</p>
+        <span aria-hidden="true">✳</span>
+
+        <p>Identity</p>
+        <span aria-hidden="true">✳</span>
+
+        <p>Digital</p>
+        <span aria-hidden="true">✳</span>
+
+        <p>Creativity</p>
+
+      </div>
+    </section>
+
+
+    <!-- WORK SECTION -->
+    <section class="work section-padding" id="work">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">What we create</p>
+
+          <h2 class="section-title">
+            Selected work<span>.</span>
+          </h2>
+        </div>
+
+        <p class="section-description">
+          A collection of ideas, identities and digital experiences
+          designed to make a difference.
+        </p>
+
+      </div>
+
+
+      <!-- PROJECT FILTER BUTTONS -->
+      <div class="work-filters" aria-label="Filter projects">
+
+        <button
+          class="filter-btn is-active"
+          type="button"
+          data-filter="all"
+          aria-pressed="true"
+        >
+          All
+        </button>
+
+        <button
+          class="filter-btn"
+          type="button"
+          data-filter="branding"
+          aria-pressed="false"
+        >
+          Branding
+        </button>
+
+        <button
+          class="filter-btn"
+          type="button"
+          data-filter="web"
+          aria-pressed="false"
+        >
+          Web Design
+        </button>
+
+        <button
+          class="filter-btn"
+          type="button"
+          data-filter="content"
+          aria-pressed="false"
+        >
+          Content
+        </button>
+
+      </div>
+
+
+      <!-- PROJECT GRID -->
+      <div class="work-grid">
+
+        <!-- PROJECT 1 -->
+        <article
+          class="work-card work-card--large"
+          data-category="branding"
+        >
+
+          <div class="work-card__image">
+            <img
+              src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85"
+              alt="Minimal interior design and furniture"
+              loading="lazy"
+            >
+
+            <span class="work-card__number">01</span>
+          </div>
+
+          <div class="work-card__info">
+            <div>
+              <p class="work-card__category">Brand identity</p>
+              <h3>Brand foundations</h3>
+            </div>
+
+            <a href="#contact" class="round-link" aria-label="Discuss brand foundations">
+              ↗
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 2 -->
+        <article
+          class="work-card"
+          data-category="web"
+        >
+
+          <div class="work-card__image">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85"
+              alt="Digital analytics displayed on a laptop"
+              loading="lazy"
+            >
+
+            <span class="work-card__number">02</span>
+          </div>
+
+          <div class="work-card__info">
+            <div>
+              <p class="work-card__category">Web design</p>
+              <h3>Digital experiences</h3>
+            </div>
+
+            <a href="#contact" class="round-link" aria-label="Discuss digital experiences">
+              ↗
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+        <article
+          class="work-card"
+          data-category="content"
+        >
+
+          <div class="work-card__image">
+            <img
+              src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=85"
+              alt="Notebook and creative writing workspace"
+              loading="lazy"
+            >
+
+            <span class="work-card__number">03</span>
+          </div>
+
+          <div class="work-card__info">
+            <div>
+              <p class="work-card__category">Content strategy</p>
+              <h3>Content systems</h3>
+            </div>
+
+            <a href="#contact" class="round-link" aria-label="Discuss content systems">
+              ↗
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+        <article
+          class="work-card work-card--wide"
+          data-category="branding"
+        >
+
+          <div class="work-card__image">
+            <img
+              src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85"
+              alt="Creative team workspace"
+              loading="lazy"
+            >
+
+            <span class="work-card__number">04</span>
+          </div>
+
+          <div class="work-card__info">
+            <div>
+              <p class="work-card__category">Creative direction</p>
+              <h3>Creative direction</h3>
+            </div>
+
+            <a href="#contact" class="round-link" aria-label="Discuss creative direction">
+              ↗
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 5 - EXTRA -->
+        <article
+          class="work-card extra-project"
+          data-category="web"
+          hidden
+        >
+
+          <div class="work-card__image">
+            <img
+              src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=85"
+              alt="Creative graphic design work"
+              loading="lazy"
+            >
+
+            <span class="work-card__number">05</span>
+          </div>
+
+          <div class="work-card__info">
+            <div>
+              <p class="work-card__category">Digital design</p>
+              <h3>Digital platforms</h3>
+            </div>
+
+            <a href="#contact" class="round-link" aria-label="Discuss digital platforms">
+              ↗
+            </a>
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 6 - EXTRA -->
+        <article
+          class="work-card extra-project"
+          data-category="content"
+          hidden
+        >
+
+          <div class="work-card__image">
+            <img
+              src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=1000&q=85"
+              alt="Creative planning and notes on a desk"
+              loading="lazy"
+            >
+
+            <span class="work-card__number">06</span>
+          </div>
+
+          <div class="work-card__info">
+            <div>
+              <p class="work-card__category">Content creation</p>
+              <h3>Visual storytelling</h3>
+            </div>
+
+            <a href="#contact" class="round-link" aria-label="Discuss visual storytelling">
+              ↗
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- SHOW MORE BUTTON -->
+      <div class="work-more">
+        <button
+          class="button button--primary"
+          id="show-more-btn"
+          type="button"
+          aria-expanded="false"
+        >
+          Show more projects
+        </button>
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT / APPROACH SECTION -->
+    <section class="approach section-padding" id="about">
+
+      <div class="approach__inner">
+
+        <div class="approach__heading">
+          <p class="eyebrow">How we think</p>
+
+          <h2 class="section-title">
+            Good work starts
+            with <span>good thinking.</span>
+          </h2>
+        </div>
+
+        <div class="approach__content">
+
+          <p class="approach__description">
+            We believe great design is more than just looking good.
+            It should solve problems, communicate clearly and create
+            meaningful connections.
+          </p>
+
+          <div class="approach__points">
+
+            <div class="approach__point">
+              <span>01</span>
+              <div>
+                <h3>Think strategically</h3>
+                <p>Every strong idea starts with a clear purpose.</p>
+              </div>
+            </div>
+
+            <div class="approach__point">
+              <span>02</span>
+              <div>
+                <h3>Design intentionally</h3>
+                <p>We make thoughtful choices that serve real people.</p>
+              </div>
+            </div>
+
+            <div class="approach__point">
+              <span>03</span>
+              <div>
+                <h3>Build for impact</h3>
+                <p>We create experiences that move businesses forward.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+
+      <div class="contact__inner">
+
+        <p class="eyebrow">Have a project in mind?</p>
+
+        <h2 class="contact__title">
+          Let's make something
+          <span>meaningful.</span>
+        </h2>
+
+        <p class="contact__description">
+          Have an idea, a challenge or just want to say hello?
+          We'd love to hear from you.
+        </p>
+
+        <a
+          href="mailto:hello@northstar.example"
+          class="button button--primary"
+        >
+          Start a conversation <span aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer__inner">
+
+      <a class="brand" href="#home" aria-label="Northstar Studio home">
+        <span class="brand__mark">N</span>
+        <span class="brand__name">northstar<span>.</span></span>
+      </a>
+
+      <p class="footer__copyright">
+        © 2026 Northstar Studio. All rights reserved.
+      </p>
+
+      <a href="#home" class="footer__back">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

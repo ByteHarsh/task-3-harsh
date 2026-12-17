@@ -1,25 +1,63 @@
-# DecodeLabs Frontend Development — Project 1
+# DecodeLabs Frontend Development — Project 3
 
 ## Project
-Northstar Studio — Static Webpage Design
 
-## Files
-- `index.html` — semantic HTML structure
-- `style.css` — external stylesheet
-- `images/` — reserved folder for local image assets (this version loads optimized AVIF/WebP images from Unsplash)
+Northstar Studio — Interactive Web Elements
 
-## Run locally
-1. Extract this folder.
-2. Open `index.html` in a browser, or use VS Code with the Live Server extension.
-3. Internet access is needed for Google Fonts and the remote image URLs.
+## Overview
 
-## Before submission
-- Replace `hello@northstar.example` with a real contact address or a project-appropriate placeholder.
-- Test all image URLs and page layout in your browser.
-- Run the HTML through https://validator.w3.org/
-- Run Lighthouse from Chrome DevTools.
-- Check the page at desktop and mobile widths.
-- Keep both `index.html` and `style.css` in the repository root.
+This project focuses on adding interactive functionality to a responsive website using JavaScript. It builds upon the previous Northstar Studio project by introducing dynamic user interactions and DOM manipulation.
 
-## Notes
-The brief does not prescribe a specific website topic. Northstar Studio is an original theme selected to demonstrate the requested header, hero, content grid and footer structure. The project uses semantic landmarks, one H1, external CSS, Grid, Flexbox, alt text, responsive breakpoints and explicit image dimensions.
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+
+## Features
+
+- **Responsive Navigation:** Mobile navigation menu with toggle functionality.
+- **Dark Mode:** Switch between light and dark themes.
+- **Theme Persistence:** Remembers the selected theme using localStorage.
+- **Project Filtering:** Filter projects by Branding, Web Design, and Content categories.
+- **Show More:** Expand and collapse additional project cards.
+- **Interactive UI:** Buttons and navigation elements with interactive states.
+
+## Key Concepts Practiced
+
+- JavaScript variables (`let` and `const`)
+- Functions and event listeners
+- DOM manipulation
+- `querySelector()` and `querySelectorAll()`
+- `classList.toggle()`
+- `setAttribute()` and `textContent`
+- `localStorage`
+- Responsive web design
+
+## Project Structure
+
+```text
+task-3-harsh/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
+4. Explore the interactive features.
+
+## Learning Outcome
+
+Through this project, I practiced JavaScript fundamentals, DOM manipulation, event handling, and implementing interactive features in a responsive website.
+
+---
+
+**Internship:** DecodeLabs Frontend Development Internship
+
+**Project:** 3 — Interactive Web Elements
